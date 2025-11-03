@@ -1,0 +1,86 @@
+/* Custom Grid System to replace Bootstrap */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+/* Column System */
+.col {
+  flex: 1;
+  padding: 0 15px;
+}
+
+/* Specific column sizes */
+.col-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+  padding: 0 15px;
+}
+
+/* Large screens */
+.col-lg-6 {
+  flex: 0 0 50%;
+  max-width: 50%;
+  padding: 0 15px;
+}
+
+.col-lg-5 {
+  flex: 0 0 41.666667%;
+  max-width: 41.666667%;
+  padding: 0 15px;
+}
+
+.col-lg-7 {
+  flex: 0 0 58.333333%;
+  max-width: 58.333333%;
+  padding: 0 15px;
+}
+
+/* Utility Classes */
+.align-items-center {
+  align-items: center;
+}
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .col-lg-6,
+  .col-lg-5,
+  .col-lg-7 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+}
+
+/* Gap utilities */
+.gap {
+  padding: 80px 0;
+}
+
+.no-bottom {
+  padding-bottom: 0;
+}
+
+/* Common layout utilities */
+.d-flex {
+  display: flex;
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.justify-content-between {
+  justify-content: space-between;
+}
+
+.justify-content-center {
+  justify-content: center;
+}
